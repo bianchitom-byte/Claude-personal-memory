@@ -22,7 +22,8 @@ active
 - NAS tidy-up: UGOS update, clear failed copy jobs, delete hidden temp file in Movies.
 - Investigate NAS abnormal shutdown and Mac mini SMB drop-outs.
 - See `chats/2026-10/2026-10-19-nas-migration-status-check.md`.
+- Install the Overhead flight display on BIA-NAS (Docker, nginx port 8095, `/volume2/docker/overhead`); tablet kiosk setup. See `chats/2026-12/2026-12-12-overhead-flight-display.md`.
 
 ---
 
-Last updated: 2026-10-23
+Last updated: 2026-12-13

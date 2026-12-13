@@ -364,3 +364,10 @@ All sync runs are recorded here in reverse-chronological order.
 - Gap: session-listing tools (`list_sessions`, `list_events`, `list_triggers`) not available again; Claude Code sessions and scheduled-task runs not read.
 - Notion Memory: no new entries since 2026-11-24 (already processed).
 - No Drive writes. `last_run_utc` left unchanged (2026-10-23T15:40:00Z). Forty-first consecutive run without session tools.
+
+## 2026-12-13 — daily sync (incomplete)
+
+- Gap: session-listing tools (`list_sessions`, `list_events`, `list_triggers`) not available again; Claude Code sessions and scheduled-task runs not read.
+- Notion Memory: 1 new entry — "Overhead flight display (DIY Avioframe)" (2026-12-12) → `chats/2026-12/2026-12-12-overhead-flight-display.md`.
+- Updated `memories/current.md` (previous archived to `memories/archive/2026-11-26.md`) and `projects/smart-home/overview.md`.
+- No Drive writes. `last_run_utc` left unchanged (2026-10-23T15:40:00Z). Forty-second consecutive run without session tools.
