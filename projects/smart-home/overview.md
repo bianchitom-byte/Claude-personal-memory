@@ -23,7 +23,8 @@ active
 - Investigate NAS abnormal shutdown and Mac mini SMB drop-outs.
 - See `chats/2026-10/2026-10-19-nas-migration-status-check.md`.
 - Install the Overhead flight display on BIA-NAS (Docker, nginx port 8095, `/volume2/docker/overhead`); tablet kiosk setup. See `chats/2026-12/2026-12-12-overhead-flight-display.md`.
+- Front gate tablet dashboard: built as a Home Assistant card, install paused by Tom on 2026-12-21. See `chats/2026-12/2026-12-21-front-gate-tablet-dashboard.md`.
 
 ---
 
-Last updated: 2026-12-13
+Last updated: 2026-12-22
