@@ -439,3 +439,9 @@ All sync runs are recorded here in reverse-chronological order.
 - "Claude Code Remote" does not appear in the account's connector list, so the earlier suggested fix (attach that connector) may not be possible; the task may need redesigning around another source.
 - Notion Memory: no new entries or edits since 2026-12-21 (already processed).
 - No Drive writes. `last_run_utc` left unchanged (2026-10-23T15:40:00Z). Fifty-third consecutive run without session tools.
+
+## 2026-12-25 — daily sync (incomplete)
+
+- Gap: session-listing tools (`list_sessions`, `list_events`, `list_triggers`) not available again; Claude Code sessions and scheduled-task runs not read.
+- Notion Memory: no new entries or edits since 2026-12-21 (already processed).
+- No Drive writes. `last_run_utc` left unchanged (2026-10-23T15:40:00Z). Fifty-fourth consecutive run without session tools.
